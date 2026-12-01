@@ -2,7 +2,7 @@
   <img src="assets/logo.png" width="76" height="76" alt="EngiAxis Connector — All-in-One Suite (CAD + CAE + EDA) Logo" />
   <h1>EngiAxis 工程连接器 · 全能版（CAD + CAE + EDA）</h1>
   <p><strong>Antigravity 2.0 原生工程软件连接插件（EA-CONN-SUITE）</strong></p>
-  <p>v1.1.7 | Antigravity 2.0+ | Node.js &gt;= 20.17 / 内置 agy-node | Windows / macOS / Linux / WSL2</p>
+  <p>v1.1.8 | Antigravity 2.0+ | Node.js &gt;= 20.17 / 内置 agy-node | Windows / macOS / Linux / WSL2</p>
   <p>
     <a href="#主要功能">主要功能</a> |
     <a href="#支持工程软件">支持工程软件</a> |
@@ -76,10 +76,10 @@
 
 | 版本 | Release 安装包 |
 | :--- | :--- |
-| **全能版 Suite (CAD + CAE + EDA)** | `engiaxis-connector-suite-v1.1.7-antigravity.zip`（本仓库默认） |
-| **CAD 专版** | `engiaxis-connector-cad-v1.1.7-antigravity.zip` |
-| **CAE 专版** | `engiaxis-connector-cae-v1.1.7-antigravity.zip` |
-| **EDA 专版** | `engiaxis-connector-eda-v1.1.7-antigravity.zip` |
+| **全能版 Suite (CAD + CAE + EDA)** | `engiaxis-connector-suite-v1.1.8-antigravity.zip`（本仓库默认） |
+| **CAD 专版** | `engiaxis-connector-cad-v1.1.8-antigravity.zip` |
+| **CAE 专版** | `engiaxis-connector-cae-v1.1.8-antigravity.zip` |
+| **EDA 专版** | `engiaxis-connector-eda-v1.1.8-antigravity.zip` |
 
 ```powershell
 # Windows (PowerShell)
